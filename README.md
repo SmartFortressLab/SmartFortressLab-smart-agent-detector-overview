@@ -1,4 +1,4 @@
-# Smart Agent Detector: an evidence-led contract review
+# Smart Agent Detector: an evidence-first contract review
 
 Smart Agent Detector is SmartFortress's AI-assisted smart-contract analysis platform within the SmartSimilar project. It helps teams triage contract risk and retain the evidence behind a decision. Each review describes the material examined at a particular time, a risk verdict, and the reasons for that verdict.
 
@@ -19,7 +19,7 @@ The workflow has six connected parts. Coverage depends on the inputs, analysis p
 | Target and inputs | Identify the chain, contract, available source or bytecode, ABI, and deployment relationship | The artifact and context actually examined |
 | Structural evidence | Compile supported source and extract code structure and behavior | Facts with source locations and coverage information |
 | Risk analysis | Apply specialist checks and, where available, historical retrieval | Candidate findings with supporting evidence |
-| Verdict | Reconcile findings, coverage, and policy gates | A `Safe`, `Suspicious`, or `Risk` label and explanation |
+| Verdict | Reconcile findings, coverage, and policy gates | A `Safe`, `Suspicious`, or `Risky` label and explanation |
 | Human review | Inspect findings and decide how to handle the result | A decision under the reviewer's own policy |
 | Delivery | Save and present the run | A record that can be reopened or attached to a workflow |
 
@@ -55,12 +55,12 @@ Human reviewers remain responsible for accepting, rejecting, or escalating a res
 | Field | Meaning |
 | --- | --- |
 | Target identity | Chain, address, source or runtime identity, proxy relationship, and run time when available |
-| Verdict | `Safe`, `Suspicious`, or `Risk` as a triage label |
+| Verdict | `Safe`, `Suspicious`, or `Risky` as a triage label |
 | Findings | Behaviors requiring attention, with evidence locations where available |
 | Coverage | Inputs and analysis paths used, plus unresolved limitations |
 | Recommendation | Guidance for review or release handling based on the verdict and policy gates |
 
-`Safe` means the applied analysis did not establish a material risk; coverage or other release conditions may still require human review. It does not certify freedom from vulnerabilities. `Suspicious` calls for human inspection. `Risk` calls for the relevant action to be held until the findings are resolved. The recommendation is report text, not a fixed list of listing or investment decisions.
+`Safe` means the applied analysis did not establish a material risk; coverage or other release conditions may still require human review. It does not certify freedom from vulnerabilities. `Suspicious` calls for human inspection. `Risky` calls for the relevant action to be held until the findings are resolved. The recommendation is report text, not a fixed list of listing or investment decisions.
 
 When attaching a result to an external file, record the target identity, run time, verdict, evidence relied on, unresolved limitations, and the decision your team made. An upgrade or material parameter change calls for a new review.
 
