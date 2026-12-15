@@ -102,4 +102,4 @@ Historical comparisons can help explain a finding, but they also depend on what 
 
 For a review or design-partner discussion, contact **SmartFortress Technology Co., Limited** at [smartfortresslab@gmail.com](mailto:smartfortresslab@gmail.com). Include the chain, contract address or source material, and the decision the review should support.
 
-Project website: [smartfortress.tech](https://www.smartfortress.tech/). Ask which analysis modes, evidence fields, and delivery options are available in your deployment.
+Project website: [smartfortress.ai](https://smartfortress.ai/). Ask which analysis modes, evidence fields, and delivery options are available in your deployment.
